@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Instalasi Komputer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Layar Awal -->
+        <div id="start-screen" class="screen active">
+            <h1>Teka-Teki Instalasi Komputer</h1>
+            <p>Uji pengetahuanmu tentang hardware dan software! Ada 30 soal menantimu.</p>
+            <button id="start-btn" class="btn">Mulai Kuis</button>
+        </div>
+
+        <!-- Layar Kuis -->
+        <div id="quiz-screen" class="screen">
+            <div id="quiz-header">
+                <span id="question-counter">Soal 1 dari 30</span>
+                <div id="score-tracker">Skor: <span id="score">0</span></div>
+            </div>
+            <h2 id="question-text">Ini adalah teks pertanyaan...</h2>
+            <div id="answer-buttons" class="btn-grid">
+                <!-- Tombol jawaban akan dibuat oleh JS -->
+            </div>
+            <div id="feedback" class="feedback-text"></div>
+            <button id="next-btn" class="btn next-btn hidden">Berikutnya &rarr;</button>
+        </div>
+
+        <!-- Layar Hasil -->
+        <div id="result-screen" class="screen">
+            <h2>Kuis Selesai!</h2>
+            <p class="final-score">Skor Akhir Anda:</p>
+            <h3 id="final-score-text">25 / 30</h3>
+            <div class="result-actions">
+                <button id="restart-btn" class="btn">Ulangi Kuis</button>
+                <button id="review-btn" class="btn review-btn">Lihat Pembahasan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Layar Pembahasan (di luar container utama untuk layout) -->
+    <div id="review-screen" class="screen">
+        <div class="review-container">
+            <h2>Kunci Jawaban & Pembahasan</h2>
+            <div id="review-content">
+                <!-- Pembahasan akan dibuat oleh JS -->
+            </div>
+            <button id="back-to-result-btn" class="btn">Kembali ke Hasil</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
